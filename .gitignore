@@ -1,0 +1,6 @@
+.env
+.venv/
+qdrant_data/
+chunks.json
+__pycache__/
+.DS_Store

@@ -1,0 +1,34 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "index": "db824d3b28dec3f9",
+  "fixture": "85e504bdae7a3b5f4f59db292317fa4768cec103cd2b6f86ef4c3071305d0a06",
+  "count": 25,
+  "answerable": 17,
+  "negatives": 8,
+  "recall": {
+    "dense": 1.0,
+    "sparse": 0.9509803921568627,
+    "hybrid": 0.9803921568627451
+  },
+  "p95_ms": 2959,
+  "retrieval_ms": 460.36,
+  "false_refusals": [
+    13
+  ],
+  "correct_refusals": 6,
+  "exact": 19,
+  "claims": 19,
+  "calculations": {
+    "S001": true,
+    "S002": true,
+    "S003": true,
+    "S004": true,
+    "S005": true,
+    "HSA eligible True": true,
+    "HSA eligible False": true
+  },
+  "reviewer": "AI review, pending human confirmation",
+  "supported": 18,
+  "citations": 18,
+  "addressed": 16
+}

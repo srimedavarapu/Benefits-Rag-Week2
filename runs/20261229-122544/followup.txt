@@ -1,0 +1,1 @@
+Baseline before the enrollment fix. Case 16 misapplied a retirement rule to medical enrollment. A separate Streamlit test with simulated search scores confirmed the new guard redirects this request to HR without calling chat. The original scores remain unchanged.
